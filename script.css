@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #0d1f11; /* Fundo verde escuro simulando tecnologia agrícola */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#pixelCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Fica atrás do texto */
+}
+
+#container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2; /* Fica na frente dos pixels */
+    width: 90%;
+    max-width: 750px;
+    text-align: center;
+    pointer-events: none; /* Permite que o clique passe direto para o fundo interativo */
+}
+
+#card {
+    background: rgba(15, 37, 20, 0.85); /* Fundo semi-transparente */
+    border: 2px solid #2e7d32;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(46, 125, 50, 0.6);
+}
+
+#textoAgro {
+    color: #e8f5e9;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    text-align: justify;
+    transition: opacity 0.2s ease;
+}
+
+.aviso {
+    color: #81c784;
+    font-size: 0.85rem;
+    margin-top: 15px;
+    font-style: italic;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px #000;
+}
